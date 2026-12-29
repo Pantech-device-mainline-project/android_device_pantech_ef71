@@ -192,3 +192,7 @@ ro.vendor.v4l2_codec2.decoder.input_buffer_size=2097152
 
 # Memory: ZRAM (the fstab), which the framework toggles through this
 persist.sys.zram_enabled=1
+
+# SoC
+ro.soc.manufacturer=Qualcomm
+ro.soc.model=MSM8937
